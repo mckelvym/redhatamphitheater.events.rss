@@ -1,10 +1,21 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<rss version="2.0">
+<rss xmlns:ev="http://purl.org/rss/1.0/modules/event/" version="2.0">
   <channel>
     <title>Red Hat Amphitheater Events</title>
     <link>https://www.redhatamphitheater.com</link>
     <description>Events at Red Hat Amphitheater in Raleigh, NC</description>
     <language>en-us</language>
-    <pubDate>Mon, 28 Dec 2026 14:16:32 GMT</pubDate>
+    <pubDate>Mon, 28 Dec 2026 15:53:45 GMT</pubDate>
+    <item>
+      <title>Dermot Kennedy (2027-08-21)</title>
+      <link>https://www.redhatamphitheater.com/events/detail/dermot-kennedy-1</link>
+      <guid isPermaLink="true">https://www.redhatamphitheater.com/events/detail/dermot-kennedy-1</guid>
+      <ev:startdate>2027-08-21</ev:startdate>
+      <description><![CDATA[Date: 2027-08-21
+
+Dermot Kennedy's performance at Red Hat Amphitheater, originally scheduled for Sunday, October 4, has been rescheduled to Saturday, August 21, 2027. All previously purchased tickets will be honored for the new date. Ticket holders will receive an email with their updated seat locations and more information soon. If you can't attend the new date, reach out to your original point of purchase for a refund. Additional tickets are not available yet, there will be an update when sales reopen.]]></description>
+      <enclosure type="image/jpeg" url="https://www.redhatamphitheater.com/assets/img/Dermot-Kennedy-Main-Event-Image-808x514-ca7ee31680.png"/>
+      <pubDate>Mon, 28 Dec 2026 15:53:45 GMT</pubDate>
+    </item>
   </channel>
 </rss>
